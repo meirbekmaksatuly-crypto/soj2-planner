@@ -29,3 +29,4 @@ python -m http.server 8000
 4. Settings → Pages → Branch: `main`, `/ (root)` → Save. Сайт `https://<логин>.github.io/<репозиторий>/` мекенжайында ашылады.
 API: JSONPlaceholder todos (GET)
 API: JSONPlaceholder todos (GET)
+Testing done in browser DevTools
