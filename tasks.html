@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="kk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Тапсырмалар – Оқу жоспарлаушы</title><link rel="stylesheet" href="css/style.css"></head><body><header><nav><a href="index.html">Басты бет</a><a href="tasks.html">Тапсырмалар</a><a href="online.html">Онлайн тапсырмалар</a><a href="contact.html">Байланыс</a><button id="themeBtn" type="button">Тақырыпты ауыстыру</button></nav></header><main>
+<section><h2>Тапсырмалар тізімі</h2>
+<form id="taskForm" class="row"><label for="taskInput">Жаңа тапсырма</label><input id="taskInput" type="text" placeholder="Мысалы: СӨЖ №1 тапсыру"><button class="btn" type="submit">Қосу</button></form>
+<p id="taskErr" class="err" role="alert"></p>
+<div class="row"><input id="search" type="search" placeholder="Іздеу..." aria-label="Іздеу"><select id="filter" aria-label="Сүзгі"><option value="all">Барлығы</option><option value="open">Орындалмаған</option><option value="done">Орындалған</option></select></div>
+<ul id="list" class="tasks"></ul></section>
+</main><footer><p>© 2026 Оқу тапсырмаларын жоспарлаушы</p></footer><script src="js/script.js"></script></body></html>

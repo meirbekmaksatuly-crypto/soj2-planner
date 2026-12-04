@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="kk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Онлайн тапсырмалар – Оқу жоспарлаушы</title><link rel="stylesheet" href="css/style.css"></head><body><header><nav><a href="index.html">Басты бет</a><a href="tasks.html">Тапсырмалар</a><a href="online.html">Онлайн тапсырмалар</a><a href="contact.html">Байланыс</a><button id="themeBtn" type="button">Тақырыпты ауыстыру</button></nav></header><main>
+<section><h2>Онлайн тапсырмалар (REST API)</h2>
+<p>Деректер тестілік JSONPlaceholder қызметінен алынады: <code>GET /todos</code>.</p>
+<form id="apiForm" class="row" novalidate>
+<label for="apiUser">Пайдаланушы</label>
+<select id="apiUser"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select>
+<label for="apiStatus">Күйі</label>
+<select id="apiStatus"><option value="">Барлығы</option><option value="true">Орындалған</option><option value="false">Орындалмаған</option></select>
+<label for="apiQuery">Іздеу</label>
+<input id="apiQuery" type="search" maxlength="50" placeholder="Мысалы: quis">
+<button class="btn" type="submit">Жүктеу</button>
+</form>
+<p id="apiErr" class="err" role="alert"></p>
+<div id="apiStatusBox" class="statusbox" hidden><span id="apiStatusText"></span> <button id="apiRetry" type="button" hidden>Қайталап көру</button> <button id="apiLocal" type="button" hidden>Жергілікті JSON</button></div>
+<p id="apiCount"></p>
+<ul id="apiList" class="tasks"></ul>
+<div id="apiDetail" class="card detail" hidden><h3>Толық мәлімет</h3><dl id="apiDl"></dl></div>
+</section>
+</main><footer><p>© 2026 Оқу тапсырмаларын жоспарлаушы</p></footer><script src="js/script.js"></script><script src="js/online.js"></script></body></html>
