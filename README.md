@@ -27,3 +27,5 @@ python -m http.server 8000
 2. Келесі commit-тер: `API интеграциясы`, `Тексеру және түзету`
 3. `git remote add origin <URL>`, `git push -u origin main`
 4. Settings → Pages → Branch: `main`, `/ (root)` → Save. Сайт `https://<логин>.github.io/<репозиторий>/` мекенжайында ашылады.
+API: JSONPlaceholder todos (GET)
+API: JSONPlaceholder todos (GET)
